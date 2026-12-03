@@ -14,7 +14,4 @@ The third step is to convert keys (public and private) to base64 format, eg. `ca
 
 The fourth step is to install Tinc VPN Client Add-on and configure it before starting.
 
-See the [DOCS.md][docs] for further details.
-
 [tinc]: https://www.tinc-vpn.org/
-[docs]: ./tinc-vpn-client/DOCS.md
