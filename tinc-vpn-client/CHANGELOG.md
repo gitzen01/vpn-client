@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.0.4
+- Update Home Assistant base image from 21.0.0 to 21.1.1 (with latest Alpine Tinc package)
+
 ## 0.0.3
 - Tinc client version bump to 1.0.37
 
